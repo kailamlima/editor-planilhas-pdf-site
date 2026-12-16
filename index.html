@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de Planilhas em PDF: tabelas do PDF direto para o Excel</title>
+<meta name="description" content="Extensão para Chrome que tira as tabelas de qualquer PDF e leva para o Excel, CSV ou área de transferência. Tudo roda no seu computador.">
+<link rel="icon" href="imagens/icone.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:#15273a;line-height:1.6;font-size:18px}
+header{background:linear-gradient(135deg,#16304f,#1f3a5f 55%,#1559a0);color:#fff;padding:48px 20px 56px}
+.w{max-width:980px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:16px;font-weight:800;font-size:22px}.brand img{width:64px}
+h1{font-size:44px;line-height:1.1;margin:28px 0 12px}h1 span{color:#f5b400}
+header p{color:#d4e2f3;font-size:20px;max-width:640px}
+.btn{display:inline-block;background:#f5b400;color:#14243a;font-weight:800;padding:14px 24px;border-radius:10px;text-decoration:none;margin-top:12px}
+main{padding:40px 20px}section{margin-bottom:48px}h2{font-size:28px}
+figure{margin:24px 0}figure img{width:100%;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+ol li,ul li{margin:6px 0}footer{border-top:1px solid #d6dbe1;padding:24px 20px;font-size:15px;color:#5b6775}
+a{color:#1559a0}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <div class="brand"><img src="imagens/icone.png" alt="">Editor de Planilhas em PDF</div>
+  <h1>Tabelas do PDF direto para o <span>Excel</span></h1>
+  <p>A extensão encontra as tabelas, você confere e baixa a planilha com números, bordas e cores. Nada sai do seu computador.</p>
+  <!-- Troque o href abaixo pelo link da Chrome Web Store depois da aprovação -->
+  <a class="btn" id="loja" href="#como-usar">Em breve na Chrome Web Store</a>
+</div></header>
+<main class="w">
+  <section>
+    <figure><img src="imagens/captura-1-encontra-tabelas.png" alt="O editor mostrando duas tabelas encontradas num PDF, marcadas como Pronto"></figure>
+  </section>
+  <section id="como-usar">
+    <h2>Como usar</h2>
+    <ol>
+      <li>Clique no ícone da extensão ou aperte <strong>Alt+Shift+P</strong>.</li>
+      <li>Abra ou arraste um PDF.</li>
+      <li>Confira os recortes sugeridos. O semáforo diz se cada tabela está <strong>Pronta</strong> ou se vale <strong>Conferir</strong>.</li>
+      <li>Clique em <strong>Baixar Excel (.xlsx)</strong>, ou copie uma tabela e cole com Ctrl+V.</li>
+    </ol>
+    <figure><img src="imagens/captura-2-planilha-de-verdade.png" alt="Comparação entre a tabela no PDF e a planilha gerada"></figure>
+  </section>
+  <section>
+    <h2>O que ele faz</h2>
+    <ul>
+      <li>Gera um .xlsx com uma aba por tabela, com valores como números de verdade.</li>
+      <li>Mantém células mescladas, bordas, cor de fundo e negrito.</li>
+      <li>Copia a tabela para colar no Excel, Google Planilhas ou LibreOffice.</li>
+      <li>Baixa CSV no padrão do Excel em português (separador ; e acentos corretos).</li>
+      <li>Gera também um PDF em A4 com as tabelas e notas, para imprimir ou anexar.</li>
+    </ul>
+    <figure><img src="imagens/captura-3-copiar-e-colar.png" alt="Botão Copiar tabela e a tabela colada numa planilha"></figure>
+  </section>
+  <section>
+    <h2>Privacidade</h2>
+    <p>Tudo roda no seu computador. O PDF não é enviado para nenhum servidor, a extensão não pede acesso aos sites que você visita e não coleta dados. Leia a <a href="privacidade.html">política de privacidade</a>.</p>
+  </section>
+  <section>
+    <h2>Limites</h2>
+    <p>PDFs digitalizados (fotos ou escaneados) não têm texto para extrair. Fórmulas não existem dentro do PDF, só os valores calculados.</p>
+  </section>
+</main>
+<footer><div class="w">Editor de Planilhas em PDF · <a href="privacidade.html">Política de privacidade</a> · <a href="https://github.com/kailamlima/editor-planilhas-pdf-site/issues">Suporte e sugestões</a></div></footer>
+</body>
+</html>
